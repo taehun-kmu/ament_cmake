@@ -33,6 +33,6 @@ if(NOT TARGET Python3::Interpreter)
   
   # FindPython3 is only available in CMake 3.12 or higher,
   # so we need at least that version.
-  cmake_minimum_required(VERSION 3.12)
+  cmake_minimum_required(VERSION 3.25.0)
   find_package(Python3 REQUIRED COMPONENTS Interpreter)
 endif()
